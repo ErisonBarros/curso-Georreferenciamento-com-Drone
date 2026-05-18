@@ -1,0 +1,16 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Dependências
+node_modules/
+__pycache__/
+
+# Arquivos de configuração local
+.env
+.env.local
